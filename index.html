@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#29241e">
+<title>Decolux — 2026 Duvar Paneli ve Lambri Koleksiyonu</title>
+<meta name="description" content="Decolux duvar lambrileri, akustik paneller ve üç boyutlu yüzeyleri keşfedin. Modelinizi seçin, WhatsApp üzerinden bilgi alın.">
+<link rel="preload" href="assets/1770.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script defer src="variants.js"></script>
+<script defer src="language.js"></script>
+<script defer src="app.js"></script>
+<script defer src="motion.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.7"/><path d="m16.4 16.4 5 5"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M4 17.2A9.8 9.8 0 1 1 7.2 20.4L2 22z"/><path fill="currentColor" stroke="none" d="M8 6.7q1-.4 1.4.3l1.1 2.5q.2.4-.9 1.6-.3.3.2 1a8 8 0 0 0 3.6 2.8q.5.2 1.4-1.2.3-.4.8-.2l2.3 1.1q.6.3.1 1.5-.9 2.1-4 1.3-4-1.2-6.6-5.2Q5.3 9 8 6.7"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+<symbol id="mark" viewBox="0 0 40 40"><path stroke-width="2.4" stroke-linecap="square" d="M3 37V3h14a17 17 0 0 1 0 34H9V9h8a11 11 0 0 1 0 22h-2V15h2a5 5 0 0 1 0 10"/></symbol>
+</svg>
+<main>
+<section id="anasayfa" aria-label="Öne çıkan mekânlar">
+<div id="scenes"></div>
+<header>
+<a class="logo" href="#anasayfa"><svg><use href="#mark"/></svg>DECOLUX</a>
+<nav id="nav">
+<a href="#anasayfa">Ana Sayfa</a>
+<div class="drop"><button id="categories" aria-expanded="false">Koleksiyonlar <svg viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg></button><div id="menu" hidden></div></div>
+<a href="#ilham">İlham Galerisi</a>
+<a href="#hakkimizda">Hakkımızda</a>
+</nav>
+<div class="tools">
+<a id="language" href="?lang=de" lang="de" aria-label="Deutsch">DE</a>
+<button id="find" aria-label="Ürün ara"><svg><use href="#search"/></svg></button>
+<a class="whatsapp" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>WhatsApp</span></a>
+<button id="hamburger" aria-expanded="false" aria-label="Menü"><svg viewBox="0 0 24 24"><path d="M1 8h22M1 16h22"/></svg></button>
+</div>
+</header>
+<div class="intro">
+<div class="eyebrow">2026 Koleksiyonu</div>
+<h1>Mekânın ruhu<br><em>dokuda saklı.</em></h1>
+<a class="pill" href="#koleksiyon" id="discover">Koleksiyonu Keşfet <svg><use href="#arrow"/></svg></a>
+</div>
+<button id="spot"><span>+</span><b></b></button>
+<div class="controls">
+<div class="pager">
+<button class="circle back" aria-label="Önceki mekân"><svg><use href="#arrow"/></svg></button>
+<button class="circle next" aria-label="Sonraki mekân"><svg><use href="#arrow"/></svg></button>
+<div class="count"><span id="num">01</span><i></i>04</div>
+</div>
+<a class="scroll" href="#koleksiyon" aria-label="Aşağı kaydır"><svg viewBox="0 0 24 36"><rect x="3" y="2" width="18" height="31" rx="9"/><path d="M12 9v6"/></svg></a>
+<div id="thumbs"></div>
+</div>
+</section>
+<section id="koleksiyon" class="section">
+<div class="eyebrow">Ürün seçkisi</div>
+<h2>Koleksiyonlar</h2>
+<div class="bar"><div id="filters"></div><button id="searchBar"><svg><use href="#search"/></svg> Ürün ara</button></div>
+<div id="grid"></div>
+<button class="pill more">Daha fazla göster <span>＋</span></button>
+</section>
+<section id="story">
+<div class="stage">
+<div class="rooms"></div>
+<div class="caption"><div class="eyebrow"></div><h2></h2><button class="pill"></button></div>
+<div class="steps"></div>
+</div>
+</section>
+<section id="ilham" class="section">
+<div class="eyebrow">Uygulamalar</div>
+<h2>İlham <em>Galerisi</em></h2>
+<div id="gallery"></div>
+</section>
+<section id="hakkimizda">
+<img src="assets/1779.webp" loading="lazy" alt="Ahşap duvar ve kiremit rengi koltuk">
+<div><div class="eyebrow">Decolux hakkında</div>
+<h2>Duvarın ötesinde</h2>
+<p>Decolux olarak duvar yüzeyleri için dekoratif ve akustik paneller tasarlıyoruz. 2026 koleksiyonumuzda ahşabın sıcak tonlarını, taş desenlerini ve ışığa göre değişen kabartmaları bir araya getirdik.</p>
+<p>Mekânınıza uygun dokuyu birlikte seçmek için bize yazın.</p>
+<a class="whatsapp pill" target="_blank" rel="noopener"><svg><use href="#wa"/></svg> WhatsApp’tan yazın</a></div>
+</section>
+</main>
+<footer><a class="logo" href="#anasayfa"><svg><use href="#mark"/></svg>DECOLUX</a>© 2026 Decolux<a href="#anasayfa">Başa dön ↑</a></footer>
+<dialog id="detail"></dialog>
+<dialog id="lookup"></dialog>
+<dialog id="viewer"></dialog>
+</body>
+</html>
